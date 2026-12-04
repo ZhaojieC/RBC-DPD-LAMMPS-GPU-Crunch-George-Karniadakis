@@ -1,6 +1,6 @@
 /* ----------------------------------------------------------------------
    RBC membrane model for LAMMPS
-   https://github.com/ZhaojieC/rbc-dpd-lammps-gpu
+   https://github.com/ZhaojieC/RBC-DPD-LAMMPS-GPU-Crunch-George-Karniadakis
    Distributed under the GNU General Public License, version 2.
 
    KOKKOS version of fix wall/bounceback: the same reflection, done on

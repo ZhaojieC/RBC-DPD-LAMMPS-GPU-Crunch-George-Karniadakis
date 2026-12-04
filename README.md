@@ -1,5 +1,7 @@
 # rbc-dpd-lammps-gpu
 
+*[CRUNCH Group](https://www.brown.edu/research/projects/crunch/) of Prof. [George Em Karniadakis](https://www.brown.edu/research/projects/crunch/george-karniadakis), Brown University. Until December 2026 this repository was called `rbc-dpd-lammps-gpu`; links to the old name lead here.*
+
 A red blood cell model for [LAMMPS](https://www.lammps.org) on one NVIDIA
 GPU: a triangulated cell membrane in a dissipative particle dynamics (DPD)
 solvent, with no-slip walls. The repository adds a few styles to a
@@ -8,7 +10,7 @@ five small examples, from a cell at rest to a cell squeezing through a
 slit.
 
 The same model for CPUs with MPI is in
-[rbc-dpd-lammps](https://github.com/ZhaojieC/rbc-dpd-lammps). Both
+[rbc-dpd-lammps](https://github.com/ZhaojieC/RBC-DPD-LAMMPS-Crunch-George-Karniadakis). Both
 repositories have the same input files.
 
 If you use this code, please cite
@@ -34,7 +36,7 @@ You need git, CMake 3.20 or newer, a C++17 compiler and the CUDA
 toolkit. Build on a machine with the GPU you will run on:
 
 ```
-git clone https://github.com/ZhaojieC/rbc-dpd-lammps-gpu.git
+git clone https://github.com/ZhaojieC/RBC-DPD-LAMMPS-GPU-Crunch-George-Karniadakis.git rbc-dpd-lammps-gpu
 cd rbc-dpd-lammps-gpu
 ./build.sh
 ```

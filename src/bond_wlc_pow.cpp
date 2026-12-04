@@ -1,6 +1,6 @@
 /* ----------------------------------------------------------------------
    RBC membrane model for LAMMPS
-   https://github.com/ZhaojieC/rbc-dpd-lammps
+   https://github.com/ZhaojieC/RBC-DPD-LAMMPS-Crunch-George-Karniadakis
    Distributed under the GNU General Public License, version 2.
 
    WLC-POW spring of the RBC spectrin network (Fedosov, Caswell and

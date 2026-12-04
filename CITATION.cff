@@ -7,7 +7,7 @@ authors:
     given-names: Zhaojie
     affiliation: Brown University
     orcid: "https://orcid.org/0000-0001-6571-247X"
-repository-code: "https://github.com/ZhaojieC/rbc-dpd-lammps-gpu"
+repository-code: "https://github.com/ZhaojieC/RBC-DPD-LAMMPS-GPU-Crunch-George-Karniadakis"
 license: GPL-2.0
 keywords:
   - red blood cell
