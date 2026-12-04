@@ -31,5 +31,9 @@ preferred-citation:
     - family-names: Karniadakis
       given-names: George Em
   journal: "Biophysical Journal"
+  volume: 125
+  issue: 23
+  start: 6766
+  end: 6785
   year: 2026
   doi: 10.1016/j.bpj.2026.10.021
