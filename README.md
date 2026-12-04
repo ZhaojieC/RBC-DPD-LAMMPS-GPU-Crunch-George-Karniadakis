@@ -12,7 +12,7 @@ The same model for CPUs with MPI is in
 repositories have the same input files.
 
 If you use this code, please cite
-[Chai et al., Biophys. J. (2026)](https://doi.org/10.1016/j.bpj.2026.10.021).
+[Chai et al., Biophys. J. 125, 6766-6785 (2026)](https://doi.org/10.1016/j.bpj.2026.10.021).
 
 <p align="center"><img src="docs/slit.gif" width="640" alt="A red cell passing through a slit"></p>
 
@@ -217,14 +217,15 @@ GPL-2.0, the license of LAMMPS (see `LICENSE`).
 
 1. Z. Chai, M. de Person, P. A. Buffet, M. Franco, G. E. Karniadakis.
    Quantifying the biophysical properties of red blood cells in Gaucher
-   disease. Biophys. J. (2026). https://doi.org/10.1016/j.bpj.2026.10.021
+   disease. Biophys. J. 125, 6766-6785 (2026).
+   https://doi.org/10.1016/j.bpj.2026.10.021
 2. Z. Chai, G. Li, P. A. Ndour, P. Connes, P. A. Buffet, M. Franco,
    G. E. Karniadakis. In silico biophysics and rheology of blood and red
    blood cells in Gaucher Disease. PLOS Comput. Biol. 21, e1012705 (2025).
    https://doi.org/10.1371/journal.pcbi.1012705
 3. Z. Chai, J. Zheng, H. Li, M. Dao, G. E. Karniadakis. Quantifying the
    biophysical properties of stomatocytes in health and disease. Biophys. J.
-   (2026). https://doi.org/10.1016/j.bpj.2026.10.007
+   125, 6578-6601 (2026). https://doi.org/10.1016/j.bpj.2026.10.007
 4. Z. Chai, N. Ahmadi Daryakenari, G. E. Karniadakis. A multiscale
    signaling-biophysical framework reveals mechanisms of macrophage-mediated
    RBC clearance in sickle cell and Gaucher disease. PNAS Nexus 5, pgag348
